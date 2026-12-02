@@ -9,9 +9,10 @@ namespace Kata {
 
         Ry(alpha, qs[0]);
         Controlled Ry([qs[0]], (pi_half, qs[1]));
-       // R1(betta, qs[0]);
-        //R1(betta, qs[1]);
-       // R1(betta, qs[0]);
+        CNOT(qs[1], qs[0]);
+        R1(betta, qs[0]);
+        R1(betta, qs[1]);
+        R1(betta, qs[0]);
 
     }
 
