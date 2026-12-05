@@ -3,7 +3,7 @@
   "position": {
     "courseId": "katas",
     "unitId": "preparing_states",
-    "activityId": "preparing_states__three_states_two_qubits_phases"
+    "activityId": "preparing_states__hardy_state"
   },
   "completions": {
     "katas__getting_started__getting_started__welcome": {
@@ -416,6 +416,9 @@
     },
     "katas__preparing_states__preparing_states__three_states_two_qubits_phases": {
       "completedAt": "2026-12-02T14:37:43.012Z"
+    },
+    "katas__preparing_states__preparing_states__hardy_state": {
+      "completedAt": "2026-12-05T20:23:58.326Z"
     }
   },
   "startedAt": "2026-07-21T14:07:59.650Z",
